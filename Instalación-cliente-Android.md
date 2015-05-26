@@ -1,9 +1,10 @@
 # Aplicaciones a instalar para Android
-
+Desde los siguientes Links deben bajarse estas dos aplicaciones.
 * [ODK Collect](https://play.google.com/store/apps/details?id=org.odk.collect.android&hl=en)
 * [ZXing Barcode Scanner](https://play.google.com/store/apps/details?id=com.google.zxing.client.android&hl=en)
 
 # Configuración inicial
+Una vez instaladas las apps deben realizar este paso por única vez. Luego las actualizaciones se harán automáticamente cuando actualizan el formulario. Es posible que el nombre de los menús estén en castellano, pero es básicamente lo mismo.
 
 * Al abrir ODK Collect se verá la siguiente pantalla 
 
@@ -24,11 +25,11 @@ Se debe repetir este último paso para actualizar el formulario en caso de que h
 
 # Completado de formularios
 
-* Apretar _Fill Blank Form_
+* Apretar _Fill Blank Form_ (o su equivalente en castellano)
 * Elegir el formulario *asistencias-pagos*
-* Completar el formulario. Se pueden agregar varios alumnos al mismo tiempo. En caso de que el lector de tarjeta no ande por cuestiones de luz, se puede introducir el número de tarjeta en forma manual.
-* Cuando se disponga de conexión 3G o Wifi, usar las opción _Send Finalized Form_ para enviarlos al servidor. 
+* Completar el formulario. Se pueden agregar varios alumnos en el mismo formulario indicando que se quiere insertar un nuevo grupo. En caso de que el lector de tarjeta no ande por cuestiones de luz, se puede introducir el número de tarjeta en forma manual.
+* Cuando se disponga de conexión 3G o Wifi, usar las opción _Send Finalized Form_ para enviarlos al servidor.
 
-Notar que se puede configurar, desde _General Settings_ para que se manden siempre que haya wifi o plan de datos disponibles para no tener que hacer manualmente el último paso.
+Notar que se puede configurar, desde _General Settings_ para que se manden siempre que haya wifi o plan de datos disponibles para no tener que hacer manualmente el último paso. El cuidado de este seteo tiene que está en que una vez que cierran el formulario se envía, sin posibilidad de corregirlo.
 
 El formulario se puede ver y completar también en https://7gwnm.enketo.org/webform .
