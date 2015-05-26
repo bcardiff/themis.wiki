@@ -1,0 +1,34 @@
+# Aplicaciones a instalar para Android
+
+* [ODK Collect](https://play.google.com/store/apps/details?id=org.odk.collect.android&hl=en)
+* [ZXing Barcode Scanner](https://play.google.com/store/apps/details?id=com.google.zxing.client.android&hl=en)
+
+# Configuración inicial
+
+* Al abrir ODK Collect se verá la siguiente pantalla 
+
+![](https://camo.githubusercontent.com/4abb93d5b4214bb9a50ed175b8a711e400aa3536/68747470733a2f2f6661726d362e737461746963666c69636b722e636f6d2f353331362f31343035383032383433395f356361636133646265635f6e2e6a7067)
+
+* Apretar el botón de menú como se muestra a continuación 
+
+![](https://camo.githubusercontent.com/2ba7efc3da9ab6bb3c3cb093a9a10697855be1f2/68747470733a2f2f6661726d362e737461746963666c69636b722e636f6d2f353139332f31343234313435323638315f396461636466653437385f6e2e6a7067)
+
+* Ir a _General Settings_ 
+
+![](https://camo.githubusercontent.com/a4c689e15ab5d3015ffd8ba62b3ef981f1bd5d60/68747470733a2f2f6661726d362e737461746963666c69636b722e636f6d2f353438342f31343234313435323133315f363837363336386464665f6e2e6a7067)
+
+* En al sección _Server Settings_ poner como URL ```http://ona.io/themis```.
+* Ir a _Get Blank Form_ y elegir el formulario que se llama *asistencias-pagos*.
+
+Se debe repetir este último paso para actualizar el formulario en caso de que haya cambios en el cronograma de clases.
+
+# Completado de formularios
+
+* Apretar _Fill Blank Form_
+* Elegir el formulario *asistencias-pagos*
+* Completar el formulario. Se pueden agregar varios alumnos al mismo tiempo. En caso de que el lector de tarjeta no ande por cuestiones de luz, se puede introducir el número de tarjeta en forma manual.
+* Cuando se disponga de conexión 3G o Wifi, usar las opción _Send Finalized Form_ para enviarlos al servidor. 
+
+Notar que se puede configurar, desde _General Settings_ para que se manden siempre que haya wifi o plan de datos disponibles para no tener que hacer manualmente el último paso.
+
+El formulario se puede ver y completar también en https://7gwnm.enketo.org/webform .
