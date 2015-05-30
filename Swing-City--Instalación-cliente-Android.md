@@ -18,8 +18,8 @@ Una vez instaladas las apps deben realizar este paso por única vez. Luego las a
 
 ![](https://camo.githubusercontent.com/a4c689e15ab5d3015ffd8ba62b3ef981f1bd5d60/68747470733a2f2f6661726d362e737461746963666c69636b722e636f6d2f353438342f31343234313435323133315f363837363336386464665f6e2e6a7067)
 
-* En al sección _Server Settings_ poner como URL ```http://ona.io/themis```.
-* Ir a _Get Blank Form_ y elegir el formulario que se llama *asistencias-pagos*.
+* En la sección _Server Settings_ poner como URL ```http://ona.io/themis```.
+* Ir a _Get Blank Form_ y elegir el formulario que se llama *asistencias-pagos*. (Para hacer pruebas utilizar el formulario *pruebas-asistencias-pagos*)
 
 Se debe repetir este último paso para actualizar el formulario en caso de que haya cambios en el cronograma de clases.
 
